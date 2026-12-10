@@ -1,21 +1,39 @@
-# Ex 09 — Event Registration Design
 
-A responsive event landing page and registration form for the Form & Future Design Summit 2027. The layout presents the event details, schedule, ticket total, and attendee fields in a clear two-column desktop design that stacks on smaller screens.
+# Figma
+Ex08 Event Registration Web Application
+Date:
+AIM:
+To design, develop and deploy a web application for event registration using Figma UI tool.
 
-## Run locally
+UI DESIGN TOOL:
+Figma
 
-Open `index.html` in a browser. The page uses plain HTML, CSS, and JavaScript; no build step or dependencies are required.
+DESIGN STEPS:
+Step 1:
+Use frames to represent screens or sections.
 
-## Form behavior
+Step 2:
+Add column grids for consistent spacing and alignment.
 
-The browser validates the required name, email, and terms fields. Submitting the form shows a demo confirmation only. It does not send attendee details, collect card information, or process a payment.
+Step 3:
+Insert shapes, text, buttons, and icons.
 
-## Figma design workflow
+Step 4:
+Use Auto Layout for flexible, responsive design.
 
-1. Use frames for the event information and registration sections.
-2. Apply column grids and consistent spacing.
-3. Add text, shapes, buttons, and icon details.
-4. Use Auto Layout to support responsive behavior.
-5. Define shared color and text styles.
-6. Name layers clearly and group related elements.
-7. Connect frames to show the registration flow.
+Step 5:
+Define color, text, and effect styles globally for consistency.
+
+Step 6:
+Name layers logically and group related elements.
+
+Step 6:
+Link frames to show navigation or interactions.
+
+Step 7:
+Select the specific frame while generating code using Anima plugin.
+
+CODE:
+OUTPUT:
+RESULT:
+The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
