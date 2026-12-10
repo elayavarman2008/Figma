@@ -1,7 +1,7 @@
 
 # Figma
 Ex09 Event Registration Web Application
-Date:
+Date:10/12/2026
 AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
 
